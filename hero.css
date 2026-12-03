@@ -1,0 +1,7 @@
+.hero-section {
+  min-height: 70vh;
+  background-image: linear-gradient(rgba(75, 54, 33, 0.45), rgba(75, 54, 33, 0.45)),
+    url("https://picsum.photos/seed/coffee/1600/900");
+  background-size: cover;
+  background-position: center;
+}
